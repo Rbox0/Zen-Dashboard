@@ -1,0 +1,501 @@
+/* Start Global Rules */
+:root {
+    --blue-color: #0075ff;
+    --blue-alt-color: #0d69d5;
+    --orange-color: #f59e0b;
+    --green-color: #22c55e;
+    --red-color: #f44336;
+    --grey-color: #888;
+    --purple-color: #5851db;
+    --main-transition: 0.3s;
+}
+
+* {
+    box-sizing: border-box
+}
+
+*:focus {
+    outline: none
+}
+
+a {
+    text-decoration: none
+}
+
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0
+}
+
+body {
+    font-family: "Open Sans", sans-serif;
+    margin: 0
+}
+
+/* End Global Rules */
+
+/* Start page */
+.page {
+    background-color: #f1f5f9;
+    min-height: 100vh
+}
+
+/* End Page */
+
+/* Start Sidebar*/
+.sidebar {
+    width: 250px;
+    box-shadow: 0 0 10px #ddd
+}
+
+.sidebar>h3 {
+    margin-bottom: 50px
+}
+
+.sidebar>h3::before,
+.sidebar>h3::after {
+    content: "";
+    position: absolute;
+    background-color: black;
+    transform: translateX(-50%);
+    left: 50%
+}
+
+.sidebar>h3::before {
+    width: 80px;
+    height: 2px;
+    bottom: -20px
+}
+
+.sidebar>h3::after {
+    border-radius: 50%;
+    border: 4px solid white;
+    width: 12px;
+    height: 12px;
+    bottom: -29px
+}
+
+.sidebar ul li a {
+    transition: var(--main-transition);
+    margin-bottom: 5px
+}
+
+.sidebar ul li a:hover {
+    background-color: #f6f6f6
+}
+
+.sidebar ul li a.active {
+    background-color: #f6f6f6
+}
+
+.sidebar ul li a span {
+    font-size: 14px;
+    margin-left: 10px
+}
+
+@media (max-width: 767px) {
+    .sidebar {
+        width: 62px;
+        padding: 10px
+    }
+
+    .sidebar>h3 {
+        margin-left: 5px;
+        font-size: 13px;
+        margin-bottom: 15px
+    }
+
+    .sidebar>h3::before,
+    .sidebar>h3::after {
+        display: none
+    }
+
+    .sidebar ul li a span {
+        display: none
+    }
+}
+
+/* End Sidebar*/
+
+/* Start Content Head */
+.content {
+    overflow: hidden;
+}
+
+.content .search::before {
+    content: "\f002";
+    position: absolute;
+    font-family: var(--fa-family-classic);
+    font-weight: 900;
+    font-size: 14px;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--gray-color)
+}
+
+.content .search input {
+    width: 160px;
+    margin-left: 5px;
+    padding-left: 30px;
+    transition: width 0.3s
+}
+
+.content .search input:focus {
+    width: 200px
+}
+
+.content .search input:focus::placeholder {
+    opacity: 0
+}
+
+.head .icons .notification::before {
+    content: "";
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    border-radius: 50px;
+    background-color: var(--red-color);
+    top: -5px;
+    right: -5px
+}
+
+.head .icons img {
+    width: 32px;
+    height: 32px;
+    margin-left: 15px
+}
+
+/* Start Title */
+h1 {
+    margin: 20px 20px 40px
+}
+
+h1::before,
+h1::after {
+    content: "";
+    position: absolute;
+    height: 3px;
+    bottom: -10px;
+    left: 0
+}
+
+h1::before {
+    background-color: white;
+    width: 120px
+}
+
+h1::after {
+    background-color: black;
+    width: 40px
+}
+
+/* End Title */
+.wrapper {
+    grid-template-columns: repeat(auto-fill, minmax(450px, 1fr));
+    margin-right: 20px;
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 767px) {
+    .wrapper {
+        grid-template-columns: minmax(200px, 1fr);
+        margin-right: 10px;
+        margin-left: 10px;
+        gap: 10px
+    }
+}/* End Global Format Pages*/
+/* Settings Page */
+/* Start Settings Box */
+.settings-page {
+    grid-template-columns: repeat(auto-fill, minmax(500px, 1fr));
+}
+
+@media (max-width: 767px) {
+    .settings-page {
+        grid-template-columns: minmax(100px, 1fr);
+        margin-left: 10px;
+        margin-right: 10px;
+        gap: 10px;
+    }
+}
+
+.settings-page .close-message {
+    border: 1px solid #ccc;
+    resize: none;
+    min-height: 150px;
+
+}
+
+.toggle-checkbox {
+    -webkit-appearance: none;
+    appearance: none;
+    display: none;
+}
+
+.toggle-switch {
+    background-color: #ccc;
+    width: 78px;
+    height: 32px;
+    border-radius: 16px;
+    position: relative;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.toggle-switch::before {
+    content: "\f00d";
+    font-family: var(--fa-style-family-classic);
+    font-weight: 900;
+    width: 24px;
+    height: 24px;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #aaa;
+    transition: var(--main-transition);
+}
+
+.toggle-checkbox:checked+.toggle-switch {
+    background-color: var(--blue-color);
+}
+
+.toggle-checkbox:checked+.toggle-switch::before {
+    content: "\f00c";
+    left: 50px;
+    color: var(--blue-color);
+}
+
+.settings-page :disabled {
+    cursor: no-drop;
+    background-color: #f0f4f8;
+    color: #888;
+}
+
+/* End Settings Box */
+
+/* Start General Info Box */
+.settings-page .last {
+    display: inline-flex;
+    width: calc(100% - 80px);
+}
+
+.settings-page .sec-box {
+    padding-bottom: 15px;
+}
+
+.settings-page .sec-box:not(:last-of-type) {
+    border-bottom: 1px solid #eee;
+}
+
+.settings-page .sec-box .button {
+    transition: var(--main-transition)
+}
+
+.settings-page .sec-box .button:hover {
+    background-color: var(--blue-alt-color);
+}
+
+/* End General Info Box */
+
+/* Social Info Box */
+.settings-page .social-boxes i {
+    width: 40px;
+    height: 40px;
+    background-color: #f6f6f6;
+    border: 1px solid #ddd;
+    border-right: none;
+    border-radius: 6px 0 0 6px;
+    transition: var(--main-transition);
+}
+
+.settings-page .social-boxes input {
+    height: 40px;
+    background-color: #f6f6f6;
+    border: 1px solid #ddd;
+    padding-left: 10px;
+    border-radius: 0 6px 6px 0;
+}
+
+.settings-page .social-boxes .facebook:focus-within i {
+    color: white;
+    background-color: #1877f2;
+}
+
+.settings-page .social-boxes .x:focus-within i {
+    color: white;
+    background-color: #111;
+}
+
+.settings-page .social-boxes .youtube:focus-within i {
+    color: white;
+    background-color: #ff0000;
+}
+
+.settings-page .social-boxes .instagram:focus-within i {
+    color: white;
+    background-color: #833ab4;
+}
+
+/* End Social Info Box */
+
+/* Start Widgets Control Box */
+.widgets-control .control label {
+    position: relative;
+    padding-left: 30px;
+    margin-bottom: 7px;
+    cursor: pointer;
+    display: block;
+    font-weight: 500;
+}
+
+.widgets-control .control input[type="checkbox"] {
+    display: none;
+}
+
+.widgets-control .control label::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 14px;
+    height: 14px;
+    border: 2px solid var(--grey-color);
+    border-radius: 4px;
+    transform: translateY(-50%);
+}
+
+.widgets-control .control label:hover::before {
+    border-color: var(--blue-alt-color);
+}
+
+.widgets-control .control label::after {
+    content: "\f00c";
+    font-family: var(--fa-style-family-classic);
+    font-weight: 900;
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 18px;
+    height: 18px;
+    border-radius: 4px;
+    background-color: var(--blue-color);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+    transform: translateY(-50%) scale(0);
+    transition: var(--main-transition);
+}
+
+.widgets-control .control input[type="checkbox"]:checked+label::after {
+    transform: translateY(-50%) scale(1);
+}
+
+.widgets-control .control input[type="checkbox"]:checked+label::before {
+    border-color: var(--blue-color);
+}
+
+.widgets-control .control input[type="checkbox"]:checked+label {
+    font-weight: 600;
+}
+/* End Widgets Control Box */
+
+/* Start Backup Manager */
+.backup-control input[type="radio"] {
+    display: none;
+}
+
+.backup-control .date label {
+    position: relative;
+    padding-left: 30px;
+    cursor: pointer;
+}
+
+.backup-control .date label::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 18px;
+    height: 18px;
+    border: 2px solid var(--grey-color);
+    border-radius: 50%;
+    transform: translateY(-50%);
+}
+
+.backup-control .date label::after {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 50%;
+    width: 12px;
+    height: 12px;
+    background-color: var(--blue-color);
+    border-radius: 50%;
+    transform: translateY(-50%) scale(0);
+    transition: var(--main-transition);
+}
+
+.backup-control .date input[type="radio"]:checked + label::before {
+    border-color: var(--blue-color);
+}
+
+.backup-control .date input[type="radio"]:checked + label::after {
+    transform: translateY(-50%) scale(1);
+}
+
+.backup-control .servers {
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+    gap: 10px;
+}
+
+@media (max-width: 767px) {
+    .backup-control .servers {
+        flex-wrap: wrap;
+    }
+}
+
+.backup-control .servers .server {
+    border: 2px solid #eee;
+    transition: var(--main-transition);
+    cursor: pointer;
+    text-align: center;
+}
+
+.backup-control .servers .server label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px;
+    cursor: pointer;
+}
+
+.backup-control .servers .server i {
+    font-size: 20px;
+}
+
+.backup-control .servers .server:hover {
+    border-color: var(--blue-alt-color);
+    transform: translateY(-3px);
+}
+
+.backup-control .servers input[type="radio"]:checked + .server {
+    border-color: var(--blue-color);
+    color: var(--blue-color);
+    transform: scale(1.03);
+    box-shadow: 0 0 10px rgba(0, 117, 255, 0.2);
+}
+/* End Backup Manager */
+/* End Settings page*/

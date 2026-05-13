@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Font Awesome Library -->
+    <link rel="stylesheet" href="../css/all.min.css">
+    <!-- Normalize -->
+    <link rel="stylesheet" href="../css/normalize.css">
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Ancizar+Serif:ital,wght@0,798;1,798&family=Cairo:wght@200..1000&family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto+Slab:wght@100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <!-- framework Css File -->
+    <link rel="stylesheet" href="../css/framework.css">
+    <!-- Main Css File -->
+    <link rel="stylesheet" href="../css/files.css">
+    <title>Files</title>
+</head>
+
+<body>
+    <div class="page d-flex">
+        <!-- Sidebar -->
+        <div class="sidebar bg-white p-20 p-relative">
+            <h3 class="p-relative txt-c mt-0">Zen</h3>
+
+            <ul>
+                <li>
+                    <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="../index.html">
+                        <i class="fa-regular fa-chart-bar fa-fw"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="../page/settings.html">
+                        <i class="fa-solid fa-gear fa-fw"></i>
+                        <span>Settings</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="../page/profile.html">
+                        <i class="fa-regular fa-user fa-fw"></i>
+                        <span>Profile</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="../page/projects.html">
+                        <i class="fa-solid fa-code fa-fw"></i>
+                        <span>Projects</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="../page/courses.html">
+                        <i class="fa-solid fa-graduation-cap fa-fw"></i>
+                        <span>Courses</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="../page/friends.html">
+                        <i class="fa-regular fa-circle-user fa-fw"></i>
+                        <span>Friends</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="active d-flex align-center fs-14 c-black rad-6 p-10" href="../page/files.html">
+                        <i class="fa-regular fa-file fa-fw"></i>
+                        <span>Files</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="../page/plans.html">
+                        <i class="fa-regular fa-credit-card fa-fw"></i>
+                        <span>Plans</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <!-- End Sidebar -->
+
+        <!-- Content -->
+        <div class="content w-full">
+            <!-- Head Content -->
+            <div class="head bg-white p-15 d-flex between-flex">
+                <div class="search p-relative">
+                    <input class="p-10 rad-10 border-eee" type="text" placeholder="Search...">
+                </div>
+                <!-- icon -->
+                <div class="icons d-flex align-center">
+                    <span class="notification p-relative">
+                        <i class="fa-regular fa-bell fa-lg"></i>
+                    </span>
+                    <!-- Head image -->
+                    <img src="../imgs/avatar.png" alt="Avatar">
+                </div>
+            </div>
+            <!-- End Head Content -->
+            <!-- Files -->
+            <h1 class="p-relative">Files</h1>
+            <div class="files-page d-flex gap-20 m-20">
+                <!-- files Statistics -->
+                <div class="files-stats bg-white rad-10 p-20 m-20 gap-20">
+                    <h2 class="mt-0 mb-15 txt-c-mobile">Files Statistics</h2>
+
+                    <!-- Images -->
+                    <div class="d-flex align-center border-eee p-10 rad-6 mb-15 fs-13">
+                        <i class="icon fa-regular fa-images fa-lg orange center-flex c-orange icon"></i>
+                        <div class="info">
+                            <span>Images</span>
+                            <span class="c-grey d-block mt-5">245 Files</span>
+                        </div>
+                        <div class="size c-grey">3.2GB</div>
+                    </div>
+
+                    <!-- Pdf -->
+                    <div class="d-flex align-center border-eee p-10 rad-6 mb-15 fs-13">
+                        <i class="icon fa-solid fa-file-pdf fa-lg red center-flex c-red icon"></i>
+                        <div class="info">
+                            <span>PDF Files</span>
+                            <span class="c-grey d-block mt-5">130 Files</span>
+                        </div>
+                        <div class="size c-grey">1.6GB</div>
+                    </div>
+
+                    <!-- Word -->
+                    <div class="d-flex align-center border-eee p-10 rad-6 mb-15 fs-13">
+                        <i class="icon fa-solid fa-file-word fa-lg blue center-flex c-blue icon"></i>
+                        <div class="info">
+                            <span>Word Files</span>
+                            <span class="c-grey d-block mt-5">78 Files</span>
+                        </div>
+                        <div class="size c-grey">800MB</div>
+                    </div>
+
+                    <!-- Zip -->
+                    <div class="d-flex align-center border-eee p-10 rad-6 mb-15 fs-13">
+                        <i class="icon fa-solid fa-file-zipper fa-lg green center-flex c-green icon"></i>
+                        <div class="info">
+                            <span>Zip Files</span>
+                            <span class="c-grey d-block mt-5">21 Files</span>
+                        </div>
+                        <div class="size c-grey">20.3GB</div>
+                    </div>
+                    <a class="upload bg-blue c-white rad-6 d-block w-fit" href="#"><i
+                            class="fa-solid fa-angles-up mr-10"></i>Upload</a>
+                </div>
+                <!-- Files content -->
+                <div class="files-content d-grid gap-20">
+                    <!-- file 1 -->
+                    <div class="file bg-white p-15 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey download-icon"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-10 mb-15" src="../imgs/image.svg" alt="Pdf">
+                        </div>
+                        <div class="file-name txt-c mb-10 fs-14">Front_Image.png</div>
+                        <p class="c-grey fs-13">Majed Alsamawi</p>
+                        <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                            <span>20/06/2024</span>
+                            <span>8.3MB</span>
+                        </div>
+                    </div>
+
+                    <!-- file 2 -->
+                    <div class="file bg-white p-15 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey download-icon"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-10 mb-15" src="../imgs/avi.svg" alt="AVI">
+                        </div>
+                        <div class="file-name txt-c mb-10 fs-14">movie_clip.avi</div>
+                        <p class="c-grey fs-13">Ali</p>
+                        <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                            <span>10/02/2024</span><span>700MB</span>
+                        </div>
+                    </div>
+
+                    <!-- file 3 -->
+                    <div class="file bg-white p-15 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey download-icon"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-10 mb-15" src="../imgs/psd.svg" alt="PSD">
+                        </div>
+                        <div class="file-name txt-c mb-10 fs-14">design.psd</div>
+                        <p class="c-grey fs-13">Sara</p>
+                        <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                            <span>12/02/2024</span><span>45MB</span>
+                        </div>
+                    </div>
+
+                    <!-- file 4 -->
+                    <div class="file bg-white p-15 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey download-icon"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-10 mb-15" src="../imgs/zip.svg" alt="ZIP">
+                        </div>
+                        <div class="file-name txt-c mb-10 fs-14">project_files.zip</div>
+                        <p class="c-grey fs-13">Omar</p>
+                        <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                            <span>15/02/2024</span><span>120MB</span>
+                        </div>
+                    </div>
+
+                    <!-- file 5 -->
+                    <div class="file bg-white p-15 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey download-icon"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-10 mb-15" src="../imgs/dll.svg" alt="DLL">
+                        </div>
+                        <div class="file-name txt-c mb-10 fs-14">system_core.dll</div>
+                        <p class="c-grey fs-13">Ahmed</p>
+                        <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                            <span>18/02/2024</span><span>5.6MB</span>
+                        </div>
+                    </div>
+
+                    <!-- file 6 -->
+                    <div class="file bg-white p-15 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey download-icon"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-10 mb-15" src="../imgs/eps.svg" alt="eps">
+                        </div>
+                        <div class="file-name txt-c mb-10 fs-14">game_mod.eps</div>
+                        <p class="c-grey fs-13">Khalid</p>
+                        <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                            <span>20/02/2024</span><span>12MB</span>
+                        </div>
+                    </div>
+
+
+                    <!-- file 7 -->
+                    <div class="file bg-white p-15 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey download-icon"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-10 mb-15" src="../imgs/pdf.svg" alt="PDF">
+                        </div>
+                        <div class="file-name txt-c mb-10 fs-14">report_final.pdf</div>
+                        <p class="c-grey fs-13">Majed</p>
+                        <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                            <span>21/02/2024</span><span>2.1MB</span>
+                        </div>
+                    </div>
+
+                    <!-- file 8 -->
+                    <div class="file bg-white p-15 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey download-icon"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-10 mb-15" src="../imgs/avi.svg" alt="AVI">
+                        </div>
+                        <div class="file-name txt-c mb-10 fs-14">video_intro.avi</div>
+                        <p class="c-grey fs-13">Yousef</p>
+                        <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                            <span>22/02/2024</span><span>900MB</span>
+                        </div>
+                    </div>
+
+                    <!-- file 9 -->
+                    <div class="file bg-white p-15 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey download-icon"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-10 mb-15" src="../imgs/psd.svg" alt="PSD">
+                        </div>
+                        <div class="file-name txt-c mb-10 fs-14">logo_design.psd</div>
+                        <p class="c-grey fs-13">Huda</p>
+                        <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                            <span>23/02/2024</span><span>55MB</span>
+                        </div>
+                    </div>
+
+                    <!-- file 10 -->
+                    <div class="file bg-white p-15 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey download-icon"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-10 mb-15" src="../imgs/zip.svg" alt="ZIP">
+                        </div>
+                        <div class="file-name txt-c mb-10 fs-14">backup.zip</div>
+                        <p class="c-grey fs-13">Ali</p>
+                        <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                            <span>24/02/2024</span><span>1.2GB</span>
+                        </div>
+                    </div>
+
+                    <!-- file 11 -->
+                    <div class="file bg-white p-15 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey download-icon"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-10 mb-15" src="../imgs/dll.svg" alt="DLL">
+                        </div>
+                        <div class="file-name txt-c mb-10 fs-14">driver.dll</div>
+                        <p class="c-grey fs-13">Omar</p>
+                        <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                            <span>25/02/2024</span><span>4.3MB</span>
+                        </div>
+                    </div>
+
+                    <!-- file 12 -->
+                    <div class="file bg-white p-15 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey download-icon"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-10 mb-15" src="../imgs/eps.svg" alt="eps">
+                        </div>
+                        <div class="file-name txt-c mb-10 fs-14">cheat.eps</div>
+                        <p class="c-grey fs-13">Saif</p>
+                        <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                            <span>26/02/2024</span><span>9MB</span>
+                        </div>
+                    </div>
+
+                    <!-- file 13 -->
+                    <div class="file bg-white p-15 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey download-icon"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-10 mb-15" src="../imgs/pdf.svg" alt="PDF">
+                        </div>
+                        <div class="file-name txt-c mb-10 fs-14">presentation.pdf</div>
+                        <p class="c-grey fs-13">Noor</p>
+                        <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                            <span>27/02/2024</span><span>6MB</span>
+                        </div>
+                    </div>
+
+                    <!-- file 14 -->
+                    <div class="file bg-white p-15 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey download-icon"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-10 mb-15" src="../imgs/avi.svg" alt="AVI">
+                        </div>
+                        <div class="file-name txt-c mb-10 fs-14">movie_full.avi</div>
+                        <p class="c-grey fs-13">Hassan</p>
+                        <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                            <span>28/02/2024</span><span>1.4GB</span>
+                        </div>
+                    </div>
+
+                    <!-- file 15 -->
+                    <div class="file bg-white p-15 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey download-icon"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-10 mb-15" src="../imgs/psd.svg" alt="PSD">
+                        </div>
+                        <div class="file-name txt-c mb-10 fs-14">ui_mockup.psd</div>
+                        <p class="c-grey fs-13">Sara</p>
+                        <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                            <span>01/03/2024</span><span>80MB</span>
+                        </div>
+                    </div>
+
+                    <!-- file 16 -->
+                    <div class="file bg-white p-15 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey download-icon"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-10 mb-15" src="../imgs/zip.svg" alt="ZIP">
+                        </div>
+                        <div class="file-name txt-c mb-10 fs-14">assets.zip</div>
+                        <p class="c-grey fs-13">Majed</p>
+                        <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                            <span>02/03/2024</span><span>300MB</span>
+                        </div>
+                    </div>
+
+                    <!-- file 17 -->
+                    <div class="file bg-white p-15 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey download-icon"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-10 mb-15" src="../imgs/dll.svg" alt="DLL">
+                        </div>
+                        <div class="file-name txt-c mb-10 fs-14">kernel.dll</div>
+                        <p class="c-grey fs-13">Ahmed</p>
+                        <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                            <span>03/03/2024</span><span>6MB</span>
+                        </div>
+                    </div>
+
+                    <!-- file 18 -->
+                    <div class="file bg-white p-15 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey download-icon"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-10 mb-15" src="../imgs/eps.svg" alt="eps">
+                        </div>
+                        <div class="file-name txt-c mb-10 fs-14">hack.eps</div>
+                        <p class="c-grey fs-13">Khalid</p>
+                        <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                            <span>04/03/2024</span><span>15MB</span>
+                        </div>
+                    </div>
+
+                    <!-- file 19 -->
+                    <div class="file bg-white p-15 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey download-icon"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-10 mb-15" src="../imgs/pdf.svg" alt="PDF">
+                        </div>
+                        <div class="file-name txt-c mb-10 fs-14">docs.pdf</div>
+                        <p class="c-grey fs-13">Ali</p>
+                        <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                            <span>05/03/2024</span><span>1MB</span>
+                        </div>
+                    </div>
+
+                    <!-- file 20 -->
+                    <div class="file bg-white p-15 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey download-icon"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-10 mb-15" src="../imgs/avi.svg" alt="AVI">
+                        </div>
+                        <div class="file-name txt-c mb-10 fs-14">clip.avi</div>
+                        <p class="c-grey fs-13">Omar</p>
+                        <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                            <span>06/03/2024</span><span>500MB</span>
+                        </div>
+                    </div>
+
+                    <!-- file 21 -->
+                    <div class="file bg-white p-15 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey download-icon"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-10 mb-15" src="../imgs/psd.svg" alt="PSD">
+                        </div>
+                        <div class="file-name txt-c mb-10 fs-14">banner.psd</div>
+                        <p class="c-grey fs-13">Huda</p>
+                        <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                            <span>07/03/2024</span><span>40MB</span>
+                        </div>
+                    </div>
+
+                    <!-- file 22 -->
+                    <div class="file bg-white p-15 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey download-icon"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-10 mb-15" src="../imgs/zip.svg" alt="ZIP">
+                        </div>
+                        <div class="file-name txt-c mb-10 fs-14">game.zip</div>
+                        <p class="c-grey fs-13">Saif</p>
+                        <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                            <span>08/03/2024</span><span>2GB</span>
+                        </div>
+                    </div>
+
+                    <!-- file 23 -->
+                    <div class="file bg-white p-15 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey download-icon"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-10 mb-15" src="../imgs/dll.svg" alt="DLL">
+                        </div>
+                        <div class="file-name txt-c mb-10 fs-14">system.dll</div>
+                        <p class="c-grey fs-13">Yousef</p>
+                        <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                            <span>09/03/2024</span><span>7MB</span>
+                        </div>
+                    </div>
+
+                    <!-- file 24 -->
+                    <div class="file bg-white p-15 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey download-icon"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-10 mb-15" src="../imgs/eps.svg" alt="eps">
+                        </div>
+                        <div class="file-name txt-c mb-10 fs-14 ">mod.eps</div>
+                        <p class="c-grey fs-13">Fatima</p>
+                        <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                            <span>10/03/2024</span><span>10MB</span>
+                        </div>
+                    </div>
+
+                    <!-- file 25 -->
+                    <div class="file bg-white p-15 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey download-icon"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-10 mb-15" src="../imgs/pdf.svg" alt="PDF">
+                        </div>
+                        <div class="file-name txt-c mb-10 fs-14 ">notes.pdf</div>
+                        <p class="c-grey fs-13">Noor</p>
+                        <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                            <span>11/03/2024</span><span>2MB</span>
+                        </div>
+                    </div>
+
+                    <!-- file 26 -->
+                    <div class="file bg-white p-15 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey download-icon"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-10 mb-15" src="../imgs/avi.svg" alt="AVI">
+                        </div>
+                        <div class="file-name txt-c mb-10 fs-14 ">trailer.avi</div>
+                        <p class="c-grey fs-13">Hassan</p>
+                        <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                            <span>12/03/2024</span><span>800MB</span>
+                        </div>
+                    </div>
+
+                    <!-- file 27 -->
+                    <div class="file bg-white p-15 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey download-icon"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-10 mb-15" src="../imgs/psd.svg" alt="PSD">
+                        </div>
+                        <div class="file-name txt-c mb-10 fs-14">design.psd</div>
+                        <p class="c-grey fs-13">Sara</p>
+                        <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                            <span>13/03/2024</span><span>60MB</span>
+                        </div>
+                    </div>
+
+                    <!-- file 28 -->
+                    <div class="file bg-white p-15 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey download-icon"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-10 mb-15" src="../imgs/zip.svg" alt="ZIP">
+                        </div>
+                        <div class="file-name txt-c mb-10 fs-14 ">project.zip</div>
+                        <p class="c-grey fs-13">Majed</p>
+                        <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                            <span>14/03/2024</span><span>900MB</span>
+                        </div>
+                    </div>
+
+                    <!-- file 29 -->
+                    <div class="file bg-white p-15 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey download-icon"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-10 mb-15" src="../imgs/dll.svg" alt="DLL">
+                        </div>
+                        <div class="file-name txt-c mb-10 fs-14">audio.dll</div>
+                        <p class="c-grey fs-13">Ahmed</p>
+                        <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                            <span>15/03/2024</span><span>3MB</span>
+                        </div>
+                    </div>
+
+                    <!-- file 30 -->
+                    <div class="file bg-white p-15 rad-10 p-relative">
+                        <i class="fa-solid fa-download c-grey download-icon"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-10 mb-15" src="../imgs/eps.svg" alt="eps">
+                        </div>
+                        <div class="file-name txt-c mb-10 fs-14 ">final.eps</div>
+                        <p class="c-grey fs-13">Khalid</p>
+                        <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                            <span>16/03/2024</span><span>8MB</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- End Files -->
+        </div>
+        <!-- End Content -->
+    </div>
+    <!-- End Page -->
+</body>
+
+</html>

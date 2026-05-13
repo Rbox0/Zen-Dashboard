@@ -1,0 +1,254 @@
+:root {
+    --blue-color: #0075ff;
+    --blue-alt-color: #0d69d5;
+    --orange-color: #f59e0b;
+    --green-color: #22c55e;
+    --red-color: #f44336;
+    --grey-color: #888;
+    --purple-color: #5851db;
+    --main-transition: 0.3s;
+}
+
+* {
+    box-sizing: border-box
+}
+
+*:focus {
+    outline: none
+}
+
+a {
+    text-decoration: none
+}
+
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0
+}
+
+body {
+    font-family: "Open Sans", sans-serif;
+    margin: 0
+}
+
+/* End Global Rules */
+
+/* Start page */
+.page {
+    background-color: #f1f5f9;
+    min-height: 100vh
+}
+
+/* End Page */
+
+/* Start Sidebar*/
+.sidebar {
+    width: 250px;
+    box-shadow: 0 0 10px #ddd
+}
+
+.sidebar>h3 {
+    margin-bottom: 50px
+}
+
+.sidebar>h3::before,
+.sidebar>h3::after {
+    content: "";
+    position: absolute;
+    background-color: black;
+    transform: translateX(-50%);
+    left: 50%
+}
+
+.sidebar>h3::before {
+    width: 80px;
+    height: 2px;
+    bottom: -20px
+}
+
+.sidebar>h3::after {
+    border-radius: 50%;
+    border: 4px solid white;
+    width: 12px;
+    height: 12px;
+    bottom: -29px
+}
+
+.sidebar ul li a {
+    transition: var(--main-transition);
+    margin-bottom: 5px
+}
+
+.sidebar ul li a:hover {
+    background-color: #f6f6f6
+}
+
+.sidebar ul li a.active {
+    background-color: #f6f6f6
+}
+
+.sidebar ul li a span {
+    font-size: 14px;
+    margin-left: 10px
+}
+
+@media (max-width: 767px) {
+    .sidebar {
+        width: 62px;
+        padding: 10px
+    }
+
+    .sidebar>h3 {
+        margin-left: 5px;
+        font-size: 13px;
+        margin-bottom: 15px
+    }
+
+    .sidebar>h3::before,
+    .sidebar>h3::after {
+        display: none
+    }
+
+    .sidebar ul li a span {
+        display: none
+    }
+}
+
+/* End Sidebar*/
+
+/* Start Content Head */
+.content {
+    overflow: hidden;
+}
+
+.content .search::before {
+    content: "\f002";
+    position: absolute;
+    font-family: var(--fa-family-classic);
+    font-weight: 900;
+    font-size: 14px;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--gray-color)
+}
+
+.content .search input {
+    width: 160px;
+    margin-left: 5px;
+    padding-left: 30px;
+    transition: width 0.3s
+}
+
+.content .search input:focus {
+    width: 200px
+}
+
+.content .search input:focus::placeholder {
+    opacity: 0
+}
+
+.head .icons .notification::before {
+    content: "";
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    border-radius: 50px;
+    background-color: var(--red-color);
+    top: -5px;
+    right: -5px
+}
+
+.head .icons img {
+    width: 32px;
+    height: 32px;
+    margin-left: 15px
+}
+
+/* Start Title */
+h1 {
+    margin: 20px 20px 40px
+}
+
+h1::before,
+h1::after {
+    content: "";
+    position: absolute;
+    height: 3px;
+    bottom: -10px;
+    left: 0
+}
+
+h1::before {
+    background-color: white;
+    width: 120px
+}
+
+h1::after {
+    background-color: black;
+    width: 70px
+}
+
+/* End Title */
+.wrapper {
+    grid-template-columns: repeat(auto-fill, minmax(450px, 1fr));
+    margin-right: 20px;
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 767px) {
+    .wrapper {
+        grid-template-columns: minmax(200px, 1fr);
+        margin-right: 10px;
+        margin-left: 10px;
+        gap: 10px
+    }
+}
+
+/* End Global Format Pages*/
+
+/* Start Courses */
+.courses-page {
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+}
+@media (max-width: 767px) {
+  .courses-page {
+    grid-template-columns: minmax(200px, 1fr);
+    margin-left: 10px;
+    margin-right: 10px;
+    gap: 10px;
+  }
+}
+.courses-page .course {
+  overflow: hidden;
+}
+.courses-page .course .cover {
+  max-width: 100%;
+}
+.courses-page .course .instructor {
+  position: absolute;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  top: 20px;
+  left: 20px;
+  border: 2px solid white;
+}
+.courses-page .course .description {
+  line-height: 1.6;
+}
+.courses-page .course .info {
+  border-top: 1px solid #eee;
+  margin-top: auto;
+  font-size: 13px;
+}
+.courses-page .course .info .title {
+  position: absolute;
+  top: -13px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 13px;
+}
+/* End Courses */
